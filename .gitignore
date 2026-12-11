@@ -4,4 +4,7 @@
 /hello/static/
 /hello/media/
 /hello/mediafiles/
-/hello/mediafiles/
+__pycache__/
+*.py[cod]
+db.sqlite3
+.env
